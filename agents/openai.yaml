@@ -1,0 +1,3 @@
+display_name: "Zero-Day Audit"
+short_description: "0-day 漏洞挖掘代码审计 — 假设证伪驱动，证据链确认，利用链构造"
+default_prompt: "审计这个项目的代码安全，寻找可利用的 0-day 漏洞"
